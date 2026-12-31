@@ -1,0 +1,21 @@
+# Code-only repo: ignore everything, then allow scripts and docs.
+# Never commit the signed-in browser profile, credentials, or people data
+# (directory caches, contact lists, resumes, donor files).
+*
+!*/
+!.gitignore
+!*.py
+!*.md
+!SpaceIndustry/Aggies_in_Space_Industry_Cover.pdf
+
+# Hard excludes, even if a rule above would allow them
+aggienetwork/
+**/playwright-profile/
+**/.playwright-mcp/
+**/__pycache__/
+.env
+.env.*
+
+# Files that hold people data from the directory
+AFS/ambiguous_decisions.py
+aggie100/data/review.md
