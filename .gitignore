@@ -7,6 +7,8 @@
 !*.py
 !*.md
 !SpaceIndustry/Aggies_in_Space_Industry_Cover.pdf
+# Industry research outputs (public-web research, built in the cloud run)
+!Industries/**
 
 # Hard excludes, even if a rule above would allow them
 aggienetwork/
